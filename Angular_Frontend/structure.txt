@@ -1,0 +1,17 @@
+auth/
+  login/
+  register/
+customer/
+  dashboard/
+  products/
+  cart/
+employee/
+  manage-products/
+  manage-orders/
+manager/
+  statistics/
+  revenue/
+shared/
+  components/
+  services/
+layout/

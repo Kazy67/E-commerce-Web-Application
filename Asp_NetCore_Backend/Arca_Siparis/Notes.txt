@@ -1,0 +1,1 @@
+﻿1. For Mapping Dtos => "Mapster" (model.Adapt<Dto>())

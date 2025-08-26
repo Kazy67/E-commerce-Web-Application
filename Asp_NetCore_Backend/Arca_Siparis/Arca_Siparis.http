@@ -1,0 +1,6 @@
+@Arca_Siparis_HostAddress = http://localhost:5227
+
+GET {{Arca_Siparis_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

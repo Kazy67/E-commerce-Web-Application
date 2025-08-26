@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Ankara",
+    "code": "AN",
+    "districts": [
+      {
+        "name": "Çankaya",
+        "mahalles": [
+          { "name": "Bahçelievler", "postCode": "06490" },
+          { "name": "Kızılay", "postCode": "06420" },
+          { "name": "Maltepe", "postCode": "06570" }
+        ]
+      },
+      {
+        "name": "Keçiören",
+        "mahalles": [
+          { "name": "Etlik", "postCode": "06010" },
+          { "name": "Aktepe", "postCode": "06280" },
+          { "name": "Şentepe", "postCode": "06310" }
+        ]
+      },
+      {
+        "name": "Mamak",
+        "mahalles": [
+          { "name": "Demirlibahçe", "postCode": "06340" },
+          { "name": "Akdere", "postCode": "06630" },
+          { "name": "Abidinpaşa", "postCode": "06520" }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Istanbul",
+    "code": "IST",
+    "districts": [
+      {
+        "name": "Kadıköy",
+        "mahalles": [
+          { "name": "Moda", "postCode": "34710" },
+          { "name": "Fenerbahçe", "postCode": "34726" },
+          { "name": "Acıbadem", "postCode": "34718" }
+        ]
+      },
+      {
+        "name": "Beşiktaş",
+        "mahalles": [
+          { "name": "Levent", "postCode": "34330" },
+          { "name": "Etiler", "postCode": "34337" },
+          { "name": "Ortaköy", "postCode": "34347" }
+        ]
+      },
+      {
+        "name": "Üsküdar",
+        "mahalles": [
+          { "name": "Altunizade", "postCode": "34662" },
+          { "name": "Çengelköy", "postCode": "34680" },
+          { "name": "Kuzguncuk", "postCode": "34674" }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bursa",
+    "code": "BUR",
+    "districts": [
+      {
+        "name": "Osmangazi",
+        "mahalles": [
+          { "name": "Çekirge", "postCode": "16070" },
+          { "name": "Altıparmak", "postCode": "16050" },
+          { "name": "Hüdavendigar", "postCode": "16090" }
+        ]
+      },
+      {
+        "name": "Nilüfer",
+        "mahalles": [
+          { "name": "Görükle", "postCode": "16285" },
+          { "name": "İhsaniye", "postCode": "16130" },
+          { "name": "Beşevler", "postCode": "16110" }
+        ]
+      },
+      {
+        "name": "Yıldırım",
+        "mahalles": [
+          { "name": "Erikli", "postCode": "16270" },
+          { "name": "Millet", "postCode": "16340" },
+          { "name": "Yavuzselim", "postCode": "16310" }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Izmir",
+    "code": "IZM",
+    "districts": [
+      {
+        "name": "Konak",
+        "mahalles": [
+          { "name": "Alsancak", "postCode": "35220" },
+          { "name": "Güzelyalı", "postCode": "35290" },
+          { "name": "Karataş", "postCode": "35260" }
+        ]
+      },
+      {
+        "name": "Bornova",
+        "mahalles": [
+          { "name": "Kazımdirik", "postCode": "35100" },
+          { "name": "Erzene", "postCode": "35040" },
+          { "name": "Evka 3", "postCode": "35050" }
+        ]
+      },
+      {
+        "name": "Karşıyaka",
+        "mahalles": [
+          { "name": "Bostanlı", "postCode": "35590" },
+          { "name": "Mavişehir", "postCode": "35610" },
+          { "name": "Alaybey", "postCode": "35600" }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Konya",
+    "code": "KON",
+    "districts": [
+      {
+        "name": "Selçuklu",
+        "mahalles": [
+          { "name": "Bosna Hersek", "postCode": "42250" },
+          { "name": "Yazır", "postCode": "42200" },
+          { "name": "Sancak", "postCode": "42160" }
+        ]
+      },
+      {
+        "name": "Meram",
+        "mahalles": [
+          { "name": "Sahibiata", "postCode": "42040" },
+          { "name": "Alavardı", "postCode": "42010" },
+          { "name": "Aşkan", "postCode": "42090" }
+        ]
+      },
+      {
+        "name": "Karatay",
+        "mahalles": [
+          { "name": "Akabe", "postCode": "42020" },
+          { "name": "Fevziçakmak", "postCode": "42060" },
+          { "name": "Doğuş", "postCode": "42080" }
+        ]
+      }
+    ]
+  }
+]
